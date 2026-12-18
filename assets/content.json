@@ -1,0 +1,125 @@
+{
+ "chapters": [
+  {
+   "id": "plan",
+   "titleEn": "A plan that survives week one",
+   "titleAr": "خطة تصمد في الأسبوع الأول",
+   "subtitleEn": "Estimate, schedule, then adjust",
+   "subtitleAr": "قدّر، ثم جدول، ثم عدّل",
+   "items": [
+    {
+     "id": "estimate",
+     "titleEn": "Estimate in hours, not pages",
+     "titleAr": "قدّر بالساعات لا بالصفحات",
+     "bodyEn": "Pages are not a measure of work: a page of diagrams can take an hour, a page of summary ten minutes. Write the hours you expect for each topic and correct the estimate after the first session on it.",
+     "bodyAr": "الصفحات ليست مقياساً للعمل: صفحة رسوم قد تأخذ ساعة، وصفحة ملخص عشر دقائق. اكتب الساعات المتوقعة لكل موضوع وصحّح التقدير بعد أول جلسة عليه.",
+     "tasks": [
+      {
+       "id": "t1",
+       "en": "Write hours for every topic",
+       "ar": "اكتب ساعات لكل موضوع"
+      },
+      {
+       "id": "t2",
+       "en": "Correct the first estimate after one session",
+       "ar": "صحّح التقدير الأول بعد جلسة واحدة"
+      }
+     ]
+    },
+    {
+     "id": "blocks",
+     "titleEn": "Study in blocks, review in gaps",
+     "titleAr": "ادرس على شكل كتل وراجع في الفراغات",
+     "bodyEn": "New material needs a block of 50 minutes without a phone. Review needs only 10 minutes, and it works best the next day: yesterday's topic, then today's.",
+     "bodyAr": "المادة الجديدة تحتاج كتلة من ٥٠ دقيقة دون هاتف. والمراجعة تحتاج ١٠ دقائق فقط، وتنجح أكثر في اليوم التالي: موضوع الأمس ثم موضوع اليوم.",
+     "tasks": [
+      {
+       "id": "t1",
+       "en": "Put a review slot at the start of each day",
+       "ar": "ضع وقت مراجعة في بداية كل يوم"
+      }
+     ]
+    },
+    {
+     "id": "rest",
+     "titleEn": "Plan the rest day",
+     "titleAr": "خطّط ليوم الراحة",
+     "bodyEn": "A plan with no rest day is abandoned on day nine. Put one day a week with no new material, and keep only the ten-minute review if you must.",
+     "bodyAr": "الخطة بلا يوم راحة تُهجر في اليوم التاسع. خصّص يوماً أسبوعياً دون مادة جديدة، واكتفِ بمراجعة عشر دقائق إن لزم.",
+     "tasks": [
+      {
+       "id": "t1",
+       "en": "Mark one rest day a week",
+       "ar": "حدد يوم راحة أسبوعياً"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "exams",
+   "titleEn": "The last week",
+   "titleAr": "الأسبوع الأخير",
+   "subtitleEn": "What to do when there is no time left to learn",
+   "subtitleAr": "ما تفعله حين لا يبقى وقت للتعلم",
+   "items": [
+    {
+     "id": "past",
+     "titleEn": "Past papers beat re-reading",
+     "titleAr": "الامتحانات السابقة أفضل من إعادة القراءة",
+     "bodyEn": "In the last week, a past paper under time teaches more than another read of the chapter: it shows what you cannot yet do. Mark it honestly, then study only what you got wrong.",
+     "bodyAr": "في الأسبوع الأخير، ورقة امتحان سابقة بوقت محدد تعلّم أكثر من قراءة أخرى للفصل: تُظهر ما لا تستطيعه بعد. صحّحها بصدق ثم ادرس فقط ما أخطأت فيه.",
+     "tasks": [
+      {
+       "id": "t1",
+       "en": "Do one timed paper",
+       "ar": "حل ورقة واحدة بوقت"
+      },
+      {
+       "id": "t2",
+       "en": "List the errors, then study only those",
+       "ar": "اكتب الأخطاء ثم ادرسها فقط"
+      }
+     ]
+    },
+    {
+     "id": "sleep",
+     "titleEn": "Sleep is part of the plan",
+     "titleAr": "النوم جزء من الخطة",
+     "bodyEn": "Memory consolidates in sleep; a night cut to four hours costs more than the hour gained. Keep the same wake time through the exam week.",
+     "bodyAr": "تثبت الذاكرة في النوم؛ وليلة تُقطع إلى أربع ساعات تخسر أكثر من الساعة المكسوبة. حافظ على وقت استيقاظ واحد في أسبوع الامتحان.",
+     "tasks": [
+      {
+       "id": "t1",
+       "en": "Fix a wake time for exam week",
+       "ar": "حدد وقت استيقاظ ثابتاً لأسبوع الامتحان"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "records",
+   "titleEn": "Records you can trust",
+   "titleAr": "سجلات يمكن الوثوق بها",
+   "subtitleEn": "Why this app exports",
+   "subtitleAr": "لماذا يصدّر هذا التطبيق",
+   "items": [
+    {
+     "id": "local",
+     "titleEn": "Your plan stays on the phone",
+     "titleAr": "خطتك تبقى على الهاتف",
+     "bodyEn": "There is no account and no server. The export is the backup: take a CSV or PDF at the end of each week so a lost phone does not lose the plan.",
+     "bodyAr": "لا حساب ولا خادم. التصدير هو النسخة الاحتياطية: خذ CSV أو PDF كل أسبوع حتى لا يضيع الهاتف الخطة.",
+     "tasks": [
+      {
+       "id": "t1",
+       "en": "Export every Sunday",
+       "ar": "صدّر كل أحد"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
