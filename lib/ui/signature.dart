@@ -702,6 +702,12 @@ String _arDays(int n) {
   return '$n يوماً';
 }
 
+String _arEveryDays(int n) {
+  if (n == 2) return 'جلسة كل يومين';
+  if (n <= 10) return 'جلسة كل $n أيام';
+  return 'جلسة كل $n يوماً';
+}
+
 class _PlanTimeline extends StatelessWidget {
   const _PlanTimeline({required this.c, required this.arabic});
   final AppController c;
@@ -742,12 +748,21 @@ class _PlanTimeline extends StatelessWidget {
         if (diff >= 0 && diff < nearestDays) nearestDays = diff;
         if (diff >= 0 && diff + 1 > days) days = diff + 1;
       }
-      final sessions = (hours * _sessionsPerHour / days).ceil();
+      // Whole sessions per day when the work needs at least one a day. Below
+      // that, a daily count rounds up to a number three times the work, which a
+      // reader cannot get back out of the hours and days printed beside it, so
+      // the row states the cadence instead: one session every N days.
+      final exact = hours * _sessionsPerHour / days;
+      final sessions = exact.ceil();
+      // A session every N days: N is 1/exact, not days/exact, or the row
+      // divides by the daily rate twice and reads four times the cadence.
+      final everyDays = exact > 0 && exact < 1 ? (1 / exact).round() : 0;
       rows.add({
         'subject': subject,
         'hours': hours,
         'days': days,
         'sessions': sessions,
+        'everyDays': everyDays,
         'topics': list.length,
       });
     });
@@ -802,9 +817,13 @@ class _PlanTimeline extends StatelessWidget {
                   ),
                 ),
                 Text(
-                  arabic
-                      ? '${row['sessions']} جلسة/يوم'
-                      : '${row['sessions']} session${(row['sessions'] as int) == 1 ? '' : 's'}/day',
+                  (row['everyDays'] as int) > 1
+                      ? (arabic
+                          ? _arEveryDays(row['everyDays'] as int)
+                          : '1 session every ${row['everyDays']} days')
+                      : (arabic
+                          ? '${row['sessions']} جلسة/يوم'
+                          : '${row['sessions']} session${(row['sessions'] as int) == 1 ? '' : 's'}/day'),
                   style: TextStyle(
                     fontSize: 12,
                     fontWeight: FontWeight.w700,
@@ -817,7 +836,7 @@ class _PlanTimeline extends StatelessWidget {
           ],
           Text(
             arabic
-                ? 'الجلسة ٥٠ دقيقة، أي ١٫٢ جلسة لكل ساعة.'
+                ? 'الجلسة 50 دقيقة، أي 1.2 جلسة لكل ساعة.'
                 : 'A session is 50 minutes, so 1.2 sessions an hour.',
             style: TextStyle(
               fontSize: 11,
