@@ -31,7 +31,7 @@ Nothing leaves the phone: no account, no server, no analytics. Export the plan a
 - Tools for days left, hours a day, sessions remaining
 - Arabic and English, right to left included, and it works offline
 
-Free for up to 15 topics. One purchase removes the ads and lifts that limit.
+The app holds up to 15 topics as it stands. The one-time Pro unlock removes the ads and lifts that limit.
 
 Arabic:
 
@@ -47,7 +47,7 @@ Arabic:
 - أدوات للأيام المتبقية والساعات في اليوم والجلسات المتبقية
 - العربية والإنجليزية مع دعم الاتجاه من اليمين إلى اليسار، ويعمل دون إنترنت
 
-مجاني حتى 15 موضوعاً. عملية شراء واحدة تزيل الإعلانات وترفع هذا الحد.
+يحفظ التطبيق ما يصل إلى 15 موضوعاً كما هو. وفتح Pro لمرة واحدة يزيل الإعلانات ويرفع هذا الحد.
 
 ## App Store
 
@@ -63,8 +63,8 @@ Arabic:
 
 ### Keywords (limit 100 characters, comma separated, no spaces after commas)
 
-    EN  study planner,exam timetable,revision plan,study sessions,exam countdown,topics,offline
-    AR  مخطط الدراسة,جدول الامتحانات,خطة المراجعة,جلسات الدراسة,العد التنازلي للامتحان,دون إنترنت
+    EN  exams,revision,syllabus,sessions,countdown,subjects,schedule,student,offline,arabic
+    AR  امتحانات,مراجعة,منهج,جلسات,عد,مواد,طالب,دون,إنترنت,عربي
 
 ### Description
 
@@ -76,7 +76,7 @@ two blocks. No separate text is kept, so the two stores cannot drift.
 - Contains ads: yes, a banner. It is non-personalised only, and the app requests
   no tracking permission, so the page states no tracking and no ATT prompt.
 - In-app purchases: one, `pro_lifetime`, a one-time 6.99 USD unlock. It removes
-  the ads and lifts the free limit of 15 topics.
+  the ads and lifts the limit of 15 topics.
 - No account, no sign-in, no server, no analytics. Works offline.
 
 ## What this copy does not claim
