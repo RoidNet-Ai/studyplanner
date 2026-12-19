@@ -1,5 +1,5 @@
 name: studyplanner
-description: "A rent ledger for landlords with one to ten units: payments, deposits, repairs and a statement per unit. Offline, no account, Arabic and English."
+description: "A study planner for one exam: your topics, the hours each needs, the days you have left, and a daily plan you can follow."
 publish_to: 'none'
 version: 1.0.0+1
 
