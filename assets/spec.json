@@ -412,5 +412,15 @@
    "done": false,
    "notes": ""
   }
- ]
+ ],
+ "strings": {
+  "en": {
+   "exportTitle": "Export the plan",
+   "exportBody": "One file with every task, its subject and its hours. CSV opens in a spreadsheet; PDF is the one you print."
+  },
+  "ar": {
+   "exportTitle": "تصدير الخطة",
+   "exportBody": "ملف واحد فيه كل مهمة ومادتها وساعاتها. CSV يفتح في جدول، وPDF هو ما تطبعه."
+  }
+ }
 }
