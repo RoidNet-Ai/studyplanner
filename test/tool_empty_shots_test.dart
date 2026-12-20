@@ -137,6 +137,11 @@ void main() {
     await _loadFonts();
   });
 
+  // A date field in this frame would otherwise photograph whatever day the test
+  // runs on, so the golden would fail again tomorrow. Pin the clock instead.
+  setUp(() => toolsClock = () => DateTime(2027, 1, 10, 12));
+  tearDown(() => toolsClock = DateTime.now);
+
   testWidgets('a tool with nothing typed', (tester) async {
     debugDisableShadows = false;
     final controller = await _boot();

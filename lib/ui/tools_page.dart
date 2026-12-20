@@ -7,6 +7,10 @@ import '../data/store.dart';
 import '../report/export.dart';
 import 'widgets.dart';
 
+/// The clock the date fields read. Defaults to the real clock; a screenshot
+/// test replaces it so the frame does not photograph today's date.
+DateTime Function() toolsClock = DateTime.now;
+
 class ToolsPage extends StatefulWidget {
   const ToolsPage({super.key});
 
@@ -161,7 +165,7 @@ class _ToolPageState extends State<ToolPage> {
         _choices[input.id] =
             input.options.isNotEmpty ? input.options.first.id : '';
       } else if (input.type == 'date') {
-        _dates[input.id] = DateTime.now();
+        _dates[input.id] = toolsClock();
       }
     }
   }
@@ -283,9 +287,9 @@ class _ToolPageState extends State<ToolPage> {
                 onTap: () async {
                   final picked = await showDatePicker(
                     context: context,
-                    initialDate: _dates[input.id] ?? DateTime.now(),
-                    firstDate: DateTime(DateTime.now().year - 10),
-                    lastDate: DateTime(DateTime.now().year + 10),
+                    initialDate: _dates[input.id] ?? toolsClock(),
+                    firstDate: DateTime(toolsClock().year - 10),
+                    lastDate: DateTime(toolsClock().year + 10),
                   );
                   if (picked != null) setState(() => _dates[input.id] = picked);
                 },
@@ -295,7 +299,7 @@ class _ToolPageState extends State<ToolPage> {
                     suffixIcon: const Icon(Icons.calendar_today_outlined, size: 20),
                   ),
                   child: Text(
-                    formatDate(_dates[input.id] ?? DateTime.now(), arabic),
+                    formatDate(_dates[input.id] ?? toolsClock(), arabic),
                   ),
                 ),
               ),
