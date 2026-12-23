@@ -1,4 +1,4 @@
-# Study Planner: Exam Timetable
+# Exam Timetable Planner
 
 Topics, sessions and a plan that fits the days you have left
 

@@ -1,4 +1,4 @@
-# Store copy: Study Planner: Exam Timetable
+# Store copy: Exam Timetable Planner
 
 The listing text for this app, English and Arabic side by side. Paste each block
 as it stands; nothing here is a translation of a block that will be rewritten.
@@ -7,8 +7,8 @@ as it stands; nothing here is a translation of a block that will be rewritten.
 
 ### Title (limit 30)
 
-    EN  Study Planner: Exam Timetable
-    AR  مخطط الدراسة: جدول الامتحانات
+    EN  Exam Timetable Planner
+    AR  مخطط جدول الاختبارات
 
 ### Short description (limit 80)
 
@@ -19,7 +19,7 @@ as it stands; nothing here is a translation of a block that will be rewritten.
 
 English:
 
-Study Planner turns one exam into a plan you can follow. Add each topic and the hours it needs, set the exam date, and the app works out what is left, how many days you still have, and the sessions that fit into them.
+Exam Timetable Planner turns one exam into a plan you can follow. Add each topic and the hours it needs, set the exam date, and the app works out what is left, how many days you still have, and the sessions that fit into them.
 
 The Today screen shows what to study now. The Plan screen lists every subject with the hours left, the days to its nearest session and the sessions a day it takes, so a subject that has fallen behind is visible before it is too late. A session is 50 minutes and the screen says so, which means every figure on it can be checked with a pencil.
 
@@ -35,7 +35,7 @@ The app holds up to 15 topics as it stands. The one-time Pro unlock removes the 
 
 Arabic:
 
-يحوّل مخطط الدراسة امتحاناً واحداً إلى خطة يمكن اتباعها. أضف كل موضوع والساعات التي يحتاجها، وحدّد تاريخ الامتحان، فيحسب التطبيق ما تبقّى وعدد الأيام المتبقية والجلسات التي تتسع لها.
+يحوّل مخطط جدول الاختبارات امتحاناً واحداً إلى خطة يمكن اتباعها. أضف كل موضوع والساعات التي يحتاجها، وحدّد تاريخ الامتحان، فيحسب التطبيق ما تبقّى وعدد الأيام المتبقية والجلسات التي تتسع لها.
 
 تعرض شاشة اليوم ما ينبغي دراسته الآن. وتعرض شاشة الخطة كل مادة بالساعات المتبقية لها، والأيام حتى أقرب جلسة، وعدد الجلسات في اليوم، فتظهر المادة المتأخرة قبل فوات الوقت. الجلسة 50 دقيقة، والشاشة تنص على ذلك، فيمكن التحقق من كل رقم عليها بقلم وورقة.
 
@@ -53,8 +53,8 @@ Arabic:
 
 ### Name (limit 30)
 
-    EN  Study Planner: Exam Timetable
-    AR  مخطط الدراسة: جدول الامتحانات
+    EN  Exam Timetable Planner
+    AR  مخطط جدول الاختبارات
 
 ### Subtitle (limit 30)
 

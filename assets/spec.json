@@ -1,9 +1,9 @@
 {
  "id": "studyplanner",
  "package": "com.roidnet.studyplanner",
- "nameEn": "Study Planner: Exam Timetable",
- "nameAr": "مخطط الدراسة: جدول الامتحانات",
- "shortNameEn": "Study Planner",
+ "nameEn": "Exam Timetable Planner",
+ "nameAr": "مخطط جدول الاختبارات",
+ "shortNameEn": "Exam Timetable",
  "taglineEn": "Topics, sessions and a plan that fits the days you have left",
  "taglineAr": "المواضيع والجلسات وخطة تناسب الأيام المتبقية",
  "descriptionEn": "A study planner for one exam: your topics, the hours each needs, the days you have left, and a daily plan you can follow. Offline, no account, Arabic and English.",
