@@ -6,6 +6,7 @@ import '../data/store.dart';
 
 import 'signature.dart';
 import 'widgets.dart';
+import 'package:clock/clock.dart';
 
 /// The plan of a merged app: the week, over the store that holds the lessons.
 ///
@@ -31,7 +32,7 @@ class PlanPage extends StatelessWidget {
     // over a lesson from last week is a claim the screen does not keep. The
     // list is the same week the card above it draws.
     final all = c.extraRecordsOf(plan.id);
-    final start = weekStart(DateTime.now());
+    final start = weekStart(clock.now());
     final end = start.add(const Duration(days: 7));
     final rows = [
       for (final r in all)

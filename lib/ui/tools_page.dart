@@ -6,10 +6,11 @@ import '../data/spec.dart';
 import '../data/store.dart';
 import '../report/export.dart';
 import 'widgets.dart';
+import 'package:clock/clock.dart';
 
 /// The clock the date fields read. Defaults to the real clock; a screenshot
 /// test replaces it so the frame does not photograph today's date.
-DateTime Function() toolsClock = DateTime.now;
+DateTime Function() toolsClock = clock.now;
 
 class ToolsPage extends StatefulWidget {
   const ToolsPage({super.key});

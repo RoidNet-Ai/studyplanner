@@ -12,6 +12,7 @@ import 'package:studyplanner/data/store.dart';
 import 'package:studyplanner/ui/settings_page.dart';
 import 'package:studyplanner/ui/tools_page.dart';
 import 'package:studyplanner/ui/record_editor.dart';
+import 'package:clock/clock.dart';
 
 Future<void> _loadFonts() async {
   final en = FontLoader('Noto Sans')
@@ -132,6 +133,18 @@ Future<void> _page(WidgetTester tester, AppController controller, Widget page) a
   await tester.pump(const Duration(milliseconds: 400));
 }
 
+/// The instant these frames are drawn at.
+///
+/// lib/ reads the date through package:clock, so a frame drawn from the real
+/// clock is a picture of the day the capture ran: it fails the next morning and
+/// a re-shoot that changed nothing looks like a change. 20 December 2026 sits
+/// mid-period for this app, which is why the seed data is written around it.
+final _today = DateTime(2026, 12, 20, 9);
+
+/// Runs [body] with the app's clock pinned to [_today].
+Future<void> _pinned(Future<void> Function() body) =>
+    withClock(Clock.fixed(_today), body);
+
 void main() {
   setUpAll(() async {
     await _loadFonts();
@@ -142,7 +155,7 @@ void main() {
   setUp(() => toolsClock = () => DateTime(2027, 1, 10, 12));
   tearDown(() => toolsClock = DateTime.now);
 
-  testWidgets('a tool with nothing typed', (tester) async {
+  testWidgets('a tool with nothing typed', (tester) => _pinned(() async {
     debugDisableShadows = false;
     final controller = await _boot();
     _size(tester);
@@ -155,5 +168,5 @@ void main() {
       matchesGoldenFile('goldens/tool_empty.png'),
     );
     debugDisableShadows = true;
-  });
+  }));
 }
